@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Source of banner.png. Render:
+     google-chrome --headless --hide-scrollbars --force-device-scale-factor=2 --window-size=1280,560 --screenshot=assets/banner.png assets/banner.html -->
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box }
+  body { width: 1280px; height: 560px; overflow: hidden; position: relative; color: #f4f1ea; background: #12141c;
+         font-family: Inter, Ubuntu, "DejaVu Sans", sans-serif }
+  body::before { content: ""; position: absolute; inset: 0;
+    background-image: radial-gradient(#ffffff14 1.2px, transparent 1.2px); background-size: 26px 26px }
+  .left { position: absolute; left: 88px; top: 118px; width: 620px }
+  h1 { font: 700 128px/1 "JetBrains Mono", "Ubuntu Mono", "DejaVu Sans Mono", monospace; letter-spacing: -5px }
+  h1 b { color: #ffb347 }
+  p { margin-top: 26px; font-size: 31px; line-height: 1.42; color: #c3c6d4; width: 540px }
+  .prompt { display: inline-flex; align-items: center; gap: 14px; margin-top: 36px; padding: 15px 22px; border-radius: 12px;
+            background: #1d202c; border: 1px solid #363b4f; font: 22px "JetBrains Mono", "Ubuntu Mono", monospace }
+  .prompt i { font-style: normal; color: #ffb347; font-weight: 700 }
+  .prompt s { width: 11px; height: 25px; background: #ffb347; text-decoration: none }
+  .stack { position: absolute; right: 88px; top: 74px; width: 440px }
+  .layer { height: 72px; margin-bottom: 14px; border-radius: 14px; padding: 0 26px; display: flex; align-items: center;
+           justify-content: space-between; color: #12141c; box-shadow: 0 10px 0 -2px #00000059 }
+  .layer span { font-size: 16px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; opacity: .62 }
+  .layer strong { font-size: 24px }
+</style>
+<div class="left">
+  <h1><b>g</b>stack</h1>
+  <p>From an empty folder to a deployed project, set up step by step by Claude Code.</p>
+  <div class="prompt"><i>›</i> follow gstack.md <s></s></div>
+</div>
+<div class="stack">
+  <div class="layer" style="background:#ffe3b8; transform:translateX(-36px)"><span>Edge</span><strong>Cloudflare</strong></div>
+  <div class="layer" style="background:#ffcd85; transform:translateX(-18px)"><span>Host</span><strong>DigitalOcean</strong></div>
+  <div class="layer" style="background:#ffb347"><span>Data</span><strong>PostgreSQL / MongoDB</strong></div>
+  <div class="layer" style="background:#f2913d; transform:translateX(18px)"><span>App</span><strong>Hono · JSX · zod</strong></div>
+  <div class="layer" style="background:#e06f3a; transform:translateX(36px)"><span>Base</span><strong>Bun · TypeScript</strong></div>
+</div>
