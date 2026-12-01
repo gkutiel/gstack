@@ -50,3 +50,7 @@ commands. Features come later, with `/add`.
 | [`templates/`](templates) | Files copied into your project |
 
 The stack is opinionated on purpose. To change it, fork the repository.
+
+## License
+
+[MIT](LICENSE)
